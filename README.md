@@ -1,6 +1,6 @@
 # Incident Tabletop
 
-An interactive, browser-only incident response exercise with three fictional scenarios: phishing, unexpected account activity, and a lost work device. Select a scenario, work through the checklist, write notes and download a text report.
+An interactive, browser-only incident response exercise with five fictional scenarios: phishing, unexpected account activity, a lost work device, suspected malware, and possible data exposure. Select a scenario, work through the checklist, write notes and download a text report.
 
 Open `index.html` locally. No installation or network request is needed. Changing scenarios resets the checklist but retains notes; refreshing or closing the page clears both. The downloaded report contains the notes, so avoid sensitive details and share carefully.
 
